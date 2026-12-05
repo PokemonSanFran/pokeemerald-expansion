@@ -23,7 +23,7 @@
 gScriptCmdTable::
 	.endif
 	script_cmd_table_entry SCR_OP_NOP                           ScrCmd_nop,                         requests_effects=1
-	script_cmd_table_entry SCR_OP_NOP1                          ScrCmd_nop1,                        requests_effects=1
+	script_cmd_table_entry SCR_OP_NOP1                          ScrCmd_nop,                         requests_effects=1
 	script_cmd_table_entry SCR_OP_END                           ScrCmd_end,                         requests_effects=1
 	script_cmd_table_entry SCR_OP_RETURN                        ScrCmd_return,                      requests_effects=1
 	script_cmd_table_entry SCR_OP_CALL                          ScrCmd_call,                        requests_effects=1
@@ -143,7 +143,7 @@ gScriptCmdTable::
 	script_cmd_table_entry SCR_OP_HIDEMONPIC                    ScrCmd_hidemonpic,                  requests_effects=1
 	script_cmd_table_entry SCR_OP_SHOWCONTESTPAINTING           ScrCmd_showcontestpainting,         requests_effects=1
 	script_cmd_table_entry SCR_OP_BRAILLEMESSAGE                ScrCmd_braillemessage,              requests_effects=1
-	script_cmd_table_entry SCR_OP_GIVEMON                       ScrCmd_nop1,                        requests_effects=1
+	script_cmd_table_entry SCR_OP_GIVEMON                       ScrCmd_nop,                         requests_effects=1
 	script_cmd_table_entry SCR_OP_GIVEEGG                       ScrCmd_giveegg,                     requests_effects=1
 	script_cmd_table_entry SCR_OP_SETMONMOVE                    ScrCmd_setmonmove,                  requests_effects=1
 	script_cmd_table_entry SCR_OP_CHECKFIELDMOVE                ScrCmd_checkfieldmove,              requests_effects=1
@@ -222,11 +222,11 @@ gScriptCmdTable::
 	script_cmd_table_entry SCR_OP_WAITMONCRY                    ScrCmd_waitmoncry,                  requests_effects=1
 	script_cmd_table_entry SCR_OP_BUFFERBOXNAME                 ScrCmd_bufferboxname,               requests_effects=1
 	script_cmd_table_entry SCR_OP_TEXTCOLOR                     ScrCmd_textcolor,                   requests_effects=1
-	script_cmd_table_entry SCR_OP_LOADHELP                      ScrCmd_nop1,                        requests_effects=1
-	script_cmd_table_entry SCR_OP_UNLOADHELP                    ScrCmd_nop1,                        requests_effects=1
+	script_cmd_table_entry SCR_OP_LOADHELP                      ScrCmd_nop,                         requests_effects=1
+	script_cmd_table_entry SCR_OP_UNLOADHELP                    ScrCmd_nop,                         requests_effects=1
 	script_cmd_table_entry SCR_OP_SIGNMSG                       ScrCmd_signmsg,                     requests_effects=1
 	script_cmd_table_entry SCR_OP_NORMALMSG                     ScrCmd_normalmsg,                   requests_effects=1
-	script_cmd_table_entry SCR_OP_COMPAREHIDDENVAR              ScrCmd_nop1,                        requests_effects=1
+	script_cmd_table_entry SCR_OP_COMPAREHIDDENVAR              ScrCmd_nop,                         requests_effects=1
 	script_cmd_table_entry SCR_OP_SETMODERNFATEFULENCOUNTER     ScrCmd_setmodernfatefulencounter,   requests_effects=1
 	script_cmd_table_entry SCR_OP_CHECKMODERNFATEFULENCOUNTER   ScrCmd_checkmodernfatefulencounter, requests_effects=1
 	script_cmd_table_entry SCR_OP_TRYWONDERCARDSCRIPT           ScrCmd_trywondercardscript,         requests_effects=1
